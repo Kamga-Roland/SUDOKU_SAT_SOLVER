@@ -20,3 +20,5 @@ Sauvegardez le résultat dans un fichier example: <<sat_output.txt>>.
 Passez le fichier de sortie du solveur en argument lors de l’exécution :
 python ValuationToSolution.py sat_output.txt
  La solution du Sudoku s’affichera directement dans la console.
+
+ Built by Roland Kamga.
